@@ -22,8 +22,8 @@ Senior .NET Backend & Desktop Developer with **10+ years of experience** designi
 ---
 
 ## Featured Projects Overview
-1. **[Private Aviation ERP System](./portfolio-en.md#1-erp-system-for-private-aviation-booking)** — 10+ years of full-cycle backend, Web API, and desktop development for flight booking and fleet management.
-2. **[Legacy Accounting Integration Port (.NET 8)](./portfolio-en.md#2-legacy-accounting-integration-port-to-net-8-rest-api)** — Migration of legacy WCF services to a modern REST API using Clean Architecture.
+1. **[Private Aviation ERP System](./portfolio-en.md#erp)** — 10+ years of full-cycle backend, Web API, and desktop development for flight booking and fleet management.
+2. **[Legacy Accounting Integration Port (.NET 8)](./portfolio-en.md#rest-api)** — Migration of legacy WCF services to a modern REST API using Clean Architecture.
 
 ---
 
