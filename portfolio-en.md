@@ -1,30 +1,15 @@
 # Work Experience
 
 <a id="erp"></a>
-## Senior .NET Backend & Desktop Developer
+## ERP System for Private Aviation Booking
 
 **Private Aviation Software Company (NDA)** | *10+ years (2016 – Present)*
 
-**My role**: Senior .NET Backend & Desktop Developer
+- **Role**: Senior Backend, Desktop & Web API Developer
+- **Overview**: End-to-end backend and desktop development for a comprehensive ERP system automating flight bookings, fleet management, and internal operations.
+- **Key Contributions**: Built the full DAL and business logic managers, created two RESTful Web APIs for mobile apps, maintained the desktop client, authored SQL Server migration scripts, automated jobs via Windows Services, and developed SSRS reports.
 
-## Project description
-Backend and desktop development for a private aviation ERP system automating flight bookings and fleet operations.
-
-Key contributions:
-- Architected the entire Data Access Layer, repositories, and business logic managers.
-- Built two RESTful Web APIs for client and staff mobile apps.
-- Maintained the main desktop app, delivering new features and ongoing support.
-- Wrote SQL Server migration scripts, automated background jobs via Windows Services, and built SSRS reports.
-
-## Skills and deliverables
-- C#
-- ASP.NET Web API
-- Windows Presentation Foundation (WPF)
-- Microsoft SQL Server
-- ERP Software
-
-## Screens
-
+---
 *Main Dashboards: booking and billing*
 ![Dashboards](./assets/mosquito/mosquito-1.png)
 
@@ -36,23 +21,18 @@ Key contributions:
 *Add invoice lines form Flight Wizard*
 ![Flight Wizard](./assets/mosquito/mosquito-3.png)
 
+
+---
 <a id="rest-api"></a>
 # Legacy Accounting Integration Port to .NET 8 REST API
 
-## My role
-Senior .NET Backend Developer
+- **Role**: Senior .NET Backend Developer
+- **Overview**: Migrated a legacy WCF-based accounting integration to a modern RESTful Web API built with .NET 8.0 and Clean Architecture.
+- **Key Contributions**: Replaced outdated WCF services and proprietary libraries with a decoupled REST API while preserving full compatibility with the legacy accounting database for new company projects.
 
-## Project description
-Migrated a legacy WCF-based accounting integration to a modern RESTful Web API built with .NET 8.0 and Clean Architecture.
-
-Key achievements:
-- Replaced outdated WCF services and proprietary libraries with a decoupled, maintainable REST API.
-- Preserved full compatibility with the legacy accounting database while enabling seamless integration for new company projects.
-- Applied Clean Architecture principles to isolate domain logic, simplify testing, and improve overall system reliability and performance.
-
-## Skills and deliverables
-- C#
-- .NET 8 | .NET Core
-- RESTful API | ASP.NET Web API
-- Clean Architecture
-- System Integration | WCF
+```mermaid
+graph LR
+    A[New Company Apps] -->|REST / JSON| B[.NET 8 Web API<br/>Clean Architecture]
+    C[Aviation ERP] -->|REST / JSON| B
+    B -->|Legacy Libraries / Adapters| D[(Legacy Accounting DB)]
+```
