@@ -25,9 +25,16 @@ Key contributions:
 
 ## Screens
 
+*Main Dashboards: booking and billing*
 ![Dashboards](./assets/mosquito/mosquito-1.png)
-![Billing Quotation](./assets/mosquito/mosquito-1.png)
-![Flight Wizard](./assets/mosquito/mosquito-1.png)
+
+---
+*Billing editor for quotations*
+![Billing Quotation](./assets/mosquito/mosquito-2.png)
+
+---
+*Add invoice lines form Flight Wizard*
+![Flight Wizard](./assets/mosquito/mosquito-3.png)
 
 <a id="rest-api"></a>
 # Legacy Accounting Integration Port to .NET 8 REST API
